@@ -1,4 +1,3 @@
-MCSM
 
 <div align="center">
 
